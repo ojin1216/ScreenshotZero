@@ -112,6 +112,7 @@
 			);
 			name = ScreenshotZero;
 			packageProductDependencies = (
+				8918E7212ED20A00002A7410 /* GoogleMobileAds */,
 			);
 			productName = ScreenshotZero;
 			productReference = 8918E6F32ED209B8002A7410 /* ScreenshotZero.app */;
@@ -199,6 +200,9 @@
 			productRefGroup = 8918E6F42ED209B8002A7410 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
+			packageReferences = (
+				8918E7202ED20A00002A7410 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			targets = (
 				8918E6F22ED209B8002A7410 /* ScreenshotZero */,
 				8918E6FF2ED209B9002A7410 /* ScreenshotZeroTests */,
@@ -267,6 +271,25 @@
 			targetProxy = 8918E70B2ED209B9002A7410 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8918E7202ED20A00002A7410 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8918E7212ED20A00002A7410 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8918E7202ED20A00002A7410 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCBuildConfiguration section */
 		8918E7122ED209B9002A7410 /* Debug */ = {
@@ -400,6 +423,7 @@
 				DEVELOPMENT_TEAM = S2Q5S9ATF3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenshotZero/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +456,7 @@
 				DEVELOPMENT_TEAM = S2Q5S9ATF3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenshotZero/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
